@@ -127,7 +127,7 @@ def transfer(users,usact,usname,passwrd):
             if int(amount) <= usact[usname]["balance"]:
                 usact[usname]["balance"] -= int(amount)
                 usact[usname]["transfer"].append((amount,trans,str(datetime.datetime.now()).split(".")[0]))
-                print("Money transferred succesfully\n"
+                print("Money transferred successfully\n"
                       "Going back to the menu...")
                 menu(users, usact, usname,passwrd)
             else:
